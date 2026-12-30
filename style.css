@@ -1,0 +1,623 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(
+        ellipse at top,
+        #202447 0%,
+        #101329 45%,
+        #050711 100%
+    );
+
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+.opening-screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 25px;
+    overflow: hidden;
+}
+
+.intro-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 700px;
+    animation: appear 2s ease forwards;
+}
+
+.small-heading {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #c4b9e9;
+    margin-bottom: 30px;
+}
+
+.main-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 12vw, 110px);
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.main-title span {
+    color: #e8c7e8;
+    font-style: italic;
+}
+
+.intro-message {
+    margin-top: 25px;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 2.2;
+    color: #d0d0df;
+}
+
+.divider {
+    width: 65px;
+    height: 1px;
+    background: #c7a6d9;
+    margin: 35px auto;
+}
+
+.year-text {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #c9b9e6;
+    margin-bottom: 30px;
+}
+
+button {
+    background: transparent;
+    border: 1px solid rgba(226, 202, 240, 0.6);
+    padding: 15px 28px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+button:hover {
+    background: rgba(207, 173, 230, 0.15);
+    box-shadow: 0 0 25px rgba(207, 173, 230, 0.3);
+    transform: translateY(-3px);
+}
+
+button span {
+    margin-left: 12px;
+    color: #e9c6ed;
+}
+
+.bottom-note {
+    margin-top: 50px;
+    color: #777b9b;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.moon {
+    position: absolute;
+    top: 10%;
+    right: 12%;
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: #f4e9da;
+    box-shadow:
+        0 0 30px rgba(244, 233, 218, 0.3),
+        0 0 80px rgba(244, 233, 218, 0.15);
+    opacity: 0.8;
+}
+
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 3s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.2;
+        transform: scale(0.7);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .moon {
+        width: 55px;
+        height: 55px;
+        top: 9%;
+        right: 10%;
+    }
+
+    .small-heading {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .intro-message {
+        font-size: 12px;
+    }
+
+    .year-text {
+        font-size: 9px;
+    }
+
+    button {
+        padding: 13px 18px;
+        font-size: 9px;
+    }
+
+    .bottom-note {
+        font-size: 9px;
+    }
+}
+/* NEW YEAR REVEAL */
+
+.newyear-screen {
+    position: fixed;
+    inset: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #292044 0%,
+            #11152e 55%,
+            #050711 100%
+        );
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 2s ease, visibility 2s;
+
+    z-index: 5;
+}
+
+.newyear-screen.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.newyear-content {
+    text-align: center;
+    max-width: 700px;
+}
+
+.reveal-small {
+    color: #cbb9e9;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.newyear-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(75px, 14vw, 130px);
+    font-weight: 300;
+    line-height: 0.9;
+}
+
+.newyear-title span {
+    color: #e8c7e8;
+    letter-spacing: 10px;
+}
+
+.sonuu-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(25px, 5vw, 40px);
+    font-weight: 400;
+    color: #f2d9ef;
+    margin-bottom: 25px;
+}
+
+.newyear-message {
+    font-size: 13px;
+    line-height: 2.2;
+    color: #d4d1e0;
+    font-weight: 300;
+    min-height: 130px;
+}
+
+.reveal-footer {
+    margin-top: 30px;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 20px;
+    color: #d6b9e9;
+}
+
+@media (max-width: 600px) {
+
+    .reveal-small {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .newyear-message {
+        font-size: 12px;
+    }
+
+    .reveal-footer {
+        font-size: 17px;
+    }
+
+}
+/* PHOTO GALLERY */
+
+.gallery-screen {
+    position: fixed;
+    inset: 0;
+    min-height: 100vh;
+    padding: 30px 20px;
+    background: radial-gradient(circle, #252044, #09091b);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease;
+    z-index: 10;
+    text-align: center;
+}
+
+.gallery-screen.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.gallery-heading {
+    margin-bottom: 25px;
+}
+
+.gallery-heading p {
+    color: #d8b9e8;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.gallery-heading h1 {
+    color: white;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    font-weight: 400;
+}
+
+.gallery-heading h1 span {
+    color: #e9b9e8;
+}
+
+.photo-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.photo-card {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+    transition: all 1s ease;
+}
+
+.photo-card.active {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+}
+
+.photo-frame {
+    width: 100%;
+    height: 350px;
+    padding: 10px;
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-caption h2 {
+    color: #f3c9ed;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.photo-caption p {
+    color: #ddd5e9;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.photo-counter {
+    color: #d8b9e8;
+    margin-top: 20px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 600px) {
+    .photo-frame {
+        height: 300px;
+    }
+
+    .gallery-heading h1 {
+        font-size: 42px;
+    }
+}
+/* FINAL MESSAGE SCREEN */
+
+.final-screen {
+    position: fixed;
+    inset: 0;
+    min-height: 100vh;
+    padding: 30px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(ellipse at top, #30204b, transparent 65%),
+        linear-gradient(135deg, #09091b, #17102c, #09091b);
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1.5s ease;
+
+    z-index: 15;
+    text-align: center;
+}
+
+.final-screen.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.final-content {
+    width: 100%;
+    max-width: 700px;
+    animation: finalReveal 2s ease;
+}
+
+.final-small {
+    color: #d9b8e8;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.final-content h1 {
+    color: #ffffff;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 65px;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.final-content h1 span {
+    color: #e9b9e8;
+}
+
+.final-content .divider {
+    margin: 30px auto;
+}
+
+.final-message {
+    color: #ded6e8;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 2.1;
+    max-width: 620px;
+    margin: auto;
+}
+
+.final-content h2 {
+    color: #f1c4e8;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-top: 35px;
+}
+
+.final-footer {
+    color: #a99ab9;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 19px;
+    margin-top: 25px;
+}
+
+.final-stars {
+    color: #e8c5f2;
+    font-size: 23px;
+    margin-top: 30px;
+    animation: starGlow 2s infinite alternate;
+}
+
+@keyframes finalReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes starGlow {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .final-content h1 {
+        font-size: 43px;
+    }
+
+    .final-message {
+        font-size: 12px;
+        line-height: 1.9;
+    }
+
+    .final-content h2 {
+        font-size: 25px;
+    }
+}
+/* Replay Surprise Button */
+
+.replay-button {
+    margin-top: 30px;
+    padding: 13px 30px;
+
+    background: transparent;
+    color: #ffd6e7;
+
+    border: 1px solid rgba(255, 214, 231, 0.7);
+    border-radius: 30px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: all 0.4s ease;
+}
+
+.replay-button:hover {
+    background: rgba(255, 182, 210, 0.15);
+    box-shadow: 0 0 20px rgba(255, 182, 210, 0.4);
+
+    transform: scale(1.06);
+}
+/* Floating Hearts Animation */
+
+#floatingHearts {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 20;
+}
+
+.floating-heart {
+    position: absolute;
+    bottom: -30px;
+    color: #ffb6d5;
+    font-size: 18px;
+    opacity: 0;
+    animation: floatHeart 9s linear forwards;
+    text-shadow: 0 0 12px rgba(255, 150, 200, 0.8);
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.8;
+    }
+
+    85% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+/* Shooting Stars Animation */
+
+.shooting-star {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 3px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 0 10px 2px #ffffff;
+    pointer-events: none;
+    z-index: 5;
+    animation: shootingStar 2s linear forwards;
+}
+
+.shooting-star::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 120px;
+    height: 1px;
+    background: linear-gradient(to left, transparent, #ffffff);
+    transform: translateY(-50%);
+}
+
+@keyframes shootingStar {
+    0% {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(350px, 250px);
+        opacity: 0;
+    }
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Sonuu | A New Beginning 2027</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- OPENING SCREEN -->
+
+    <div class="stars" id="stars"></div>
+    <div id="floatingHearts"></div>
+
+    <main class="opening-screen">
+
+        <div class="moon"></div>
+
+        <div class="intro-content">
+
+            <p class="small-heading">A LITTLE SOMETHING FOR YOU</p>
+
+            <h1 class="main-title">
+                Hey, <span>Sonuu...</span>
+            </h1>
+
+            <p class="intro-message">
+                Some moments deserve more than ordinary words.
+                <br>
+                And this little moment is just for you.
+            </p>
+
+            <div class="divider"></div>
+
+            <p class="year-text">A NEW CHAPTER AWAITS</p>
+
+            <button id="startButton">
+                ENTER YOUR LITTLE WORLD
+                <span>✦</span>
+            </button>
+
+            <p class="bottom-note">
+                Made with a little thought and lots of warmth.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- NEW YEAR REVEAL SECTION -->
+
+    <section class="newyear-screen" id="newYearScreen">
+
+        <div class="newyear-content">
+
+            <p class="reveal-small">A BRAND NEW BEGINNING</p>
+
+            <h1 class="newyear-title">
+                Hello,<br>
+                <span>2027</span>
+            </h1>
+
+            <div class="divider"></div>
+
+            <h2 class="sonuu-title">Happy New Year, Sonuu ❤️</h2>
+
+            <p class="newyear-message" id="newYearMessage"></p>
+
+            <p class="reveal-footer">
+                Here's to another beautiful chapter...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO GALLERY SECTION -->
+
+    <section class="gallery-screen" id="galleryScreen">
+
+        <div class="gallery-heading">
+
+            <p>A COLLECTION OF LITTLE MOMENTS</p>
+
+            <h1>Just <span>You...</span></h1>
+
+            <div class="divider"></div>
+
+        </div>
+
+        <div class="photo-container">
+
+            <div class="photo-card active" id="photoCard">
+
+                <div class="photo-frame">
+
+                    <img
+                        id="galleryImage"
+                        src="images/photo1.jpeg"
+                        alt="Sonuu">
+
+                </div>
+
+                <div class="photo-caption">
+
+                    <h2 id="photoTitle">Simply Beautiful</h2>
+
+                    <p id="photoMessage"></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="photo-counter" id="photoCounter">
+            01 / 06
+        </div>
+
+    </section>
+
+
+    <!-- FINAL MESSAGE SECTION -->
+
+    <section class="final-screen" id="finalScreen">
+
+        <div class="final-content">
+
+            <p class="final-small">ONE LAST THING...</p>
+
+            <h1>
+                A little wish<br>
+                <span>for you, Sonuu.</span>
+            </h1>
+
+            <div class="divider"></div>
+
+            <p class="final-message">
+
+                As this new year begins, I hope you find reasons to smile
+                even on ordinary days. I hope your efforts turn into
+                achievements, your dreams slowly become reality, and
+                you discover beautiful things along the way.
+
+                <br><br>
+
+                Never forget how much potential you carry within yourself.
+                Keep being genuine, keep moving forward, and never stop
+                creating moments that make you happy.
+
+            </p>
+
+            <h2>Make 2027 unforgettable. ❤️</h2>
+
+            <p class="final-footer">
+                With warm wishes, always...
+            </p>
+
+            <div class="final-stars">✦ &nbsp; ✧ &nbsp; ✦</div>
+            <button class="replay-button" onclick="location.reload()">
+    ↻ Experience Again
+</button>
+
+        </div>
+
+    </section>
+<audio id="backgroundMusic" loop>
+    <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
